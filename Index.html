@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATN - Métodos Numéricos</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- MathJS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.1/math.min.js"></script>
+    <!-- ChartJS -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<!-- ChartJS -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3.0.1/dist/chartjs-plugin-annotation.min.js"></script>
+    
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <h1>ATN - Métodos Numéricos</h1>
+        <nav>
+            <a href="#integracion">Integración</a>
+            <a href="#derivacion">Derivación</a>
+        </nav>
+    </header>
+
+    <!-- CONTENEDOR -->
+    <main class="container">
+
+        <!-- INTEGRACIÓN -->
+        <section id="integracion" class="card">
+
+            <h2>Integración Numérica</h2>
+
+            <div class="form-group">
+                <label>Función f(x)</label>
+                <input type="text" id="funcionIntegracion" placeholder="Ej: x^2 + 2*x">
+            </div>
+
+            <div class="grid">
+                <div class="form-group">
+                    <label>Límite inferior (a)</label>
+                    <input type="number" id="a">
+                </div>
+                <div class="form-group">
+                    <label>Límite superior (b)</label>
+                    <input type="number" id="b">
+                </div>
+                <div class="form-group">
+                    <label>Segmentos (n) — usar múltiplo de 6</label>
+                    <input type="number" id="n" placeholder="Ej: 6">
+                </div>
+            </div>
+
+            <div class="buttons">
+                <button id="btnResolverIntegracion" class="btn-primary">
+                    ▶ Resolver todos los métodos
+                </button>
+                <button id="btnGraficaIntegracion" class="btn-grafica" disabled>
+                    📈 Ver Gráfica Comparativa
+                </button>
+            </div>
+
+           <div id="resultadoIntegracion" class="resultado">
+             <div id="resultadoTrapecio">Esperando cálculo...</div>
+            <div id="resultadoSimpson13"></div>
+            <div id="resultadoSimpson38"></div>
+            </div>
+
+        </section>
+
+        <!-- DERIVACIÓN -->
+        <section id="derivacion" class="card">
+
+            <h2>Derivación Numérica</h2>
+
+            <div class="form-group">
+                <label>Función f(x)</label>
+                <input type="text" id="funcionDerivacion" placeholder="Ej: x^3 + 5*x">
+            </div>
+
+            <div class="grid">
+                <div class="form-group">
+                    <label>Valor de x</label>
+                    <input type="number" id="x">
+                </div>
+                <div class="form-group">
+                    <label>Valor de h</label>
+                    <input type="number" step="0.01" id="h">
+                </div>
+            </div>
+
+            <div class="buttons">
+                <button id="btnResolverDerivacion" class="btn-primary">
+                    ▶ Resolver todos los métodos
+                </button>
+                <button id="btnGraficaDerivacion" class="btn-grafica" disabled>
+                    📈 Ver Gráfica Comparativa
+                </button>
+            </div>
+
+            <div id="resultadoDerivacion" class="resultado">
+             <div id="resultadoAdelante">Esperando cálculo...</div>
+             <div id="resultadoAtras"></div>
+             <div id="resultadoCentral"></div>
+             <div id="resultadoSegunda"></div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- SCRIPTS -->
+    <script type="module" src="js/app.js"></script>
+
+</body>
+</html>
